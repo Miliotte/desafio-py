@@ -1,48 +1,38 @@
 # 🏦 Sistema Bancário em Python
 
-Um sistema bancário simples, porém completo, desenvolvido em Python para fins de estudo.  
-Este projeto inclui criação de usuários, criação de contas, depósitos, saques, extratos e listagem de contas.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
----
+Sistema bancário simples, feito em Python para estudo: cadastro de usuários e contas, depósitos, saques, extrato e listagem de contas.
 
 ## 📌 Funcionalidades
 
 ### 👤 Usuários
 - Criar usuário (CPF único)
-- Associar usuário a contas bancárias
+- Vincular usuário a contas bancárias
 
 ### 🏦 Contas
-- Criar conta bancária (agência padrão `0001`)
-- Suporte para múltiplas contas
-- Cada conta possui:
-  - Saldo
-  - Extrato
-  - Limite de saque (R$ 500)
-  - Limite diário de saques (3)
+- Criar conta (agência padrão `0001`)
+- Várias contas por usuário
+- Cada conta tem saldo, extrato, limite por saque (R$ 500) e limite de 3 saques por dia
 
-### 💰 Operações Bancárias
+### 💰 Operações
 - Depósito
-- Saque com validações:
-  - Saldo insuficiente
-  - Limite excedido
-  - Limite de saques diários
+- Saque, com validação de saldo insuficiente, limite excedido e limite diário de saques
 - Extrato detalhado
 
 ### 📋 Listagem
 - Listar todas as contas cadastradas
 
----
+## ▶️ Como executar
 
-## 🚀 Como Executar
-
-1. Certifique-se de ter o **Python 3 instalado**.
-2. Baixe ou clone este repositório:
+Precisa apenas do **Python 3**, sem dependências externas.
 
 ```bash
-git clone https://github.com/seu-usuario/sistema-bancario.git
+git clone https://github.com/Miliotte/desafio-py.git
+cd desafio-py
+python desafio.py
 ```
-🧑‍💻 Autor
 
-Ricardo Miliotte
-🔗 LinkedIn: https://www.linkedin.com/in/ricardo-miliotte/
+---
 
+Feito com :black_heart: por [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte/)
